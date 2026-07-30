@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose
+passlib[bcrypt]
+python-multipart
+bcrypt==4.0.1
+python-dotenv 
+httpx 
+pytest
+beautifulsoup4
+requests
