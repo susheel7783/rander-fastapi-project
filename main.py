@@ -757,3 +757,6 @@ def get_news_cache():
         "data":cache_data,
         "time_taken":f"{time_taken} seconds"
     }
+
+# CREATE DATABASE blogdb;   to create database in postgresql
+# just open terminal and type psql postgres and then type CREATE DATABASE blogdb; to create database in postgresql
