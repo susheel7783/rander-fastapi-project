@@ -759,4 +759,6 @@ def get_news_cache():
     }
 
 # CREATE DATABASE blogdb;   to create database in postgresql
-# just open terminal and type psql postgres and then type CREATE DATABASE blogdb; to create database in postgresql
+# just open terminal and type psql postgres and press enter and then type CREATE DATABASE blogdb; to create database in postgresql
+#\l to list all databases
+#\c blogdb to connect to blogdb database    
